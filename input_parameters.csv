@@ -1,0 +1,5 @@
+Parameter,Baseline,Minimum,Maximum,Unit,Source
+radius,2,0.5,4,mm,"Baseline consistent with reference [9], Table 1; sweep range assumed"
+length,10,5,50,cm,Assumed segment length and sweep range
+viscosity,3.5,2,6,mPa.s,"Baseline high-shear assumption in reference [9], Section 3; sweep range assumed"
+pressure,4000,1000,8000,Pa,Assumed pressure difference and sweep range
